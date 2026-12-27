@@ -39,4 +39,4 @@ https://zeiraku-2027.cloud.run
 - 🛍️ **その他2027年オフラインツール一覧（Gumroad）**：https://singguge.gumroad.com
 
 ---
-_Updated: 2026-12-27_
+_Updated: 2026-12-27（令和8年度税制改正・2027年3割特例対応版）_
