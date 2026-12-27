@@ -24,3 +24,4 @@ https://focus-os-2027.cloud.run
 - 💻 **GitHub（MIT Open Source）**：https://github.com/singguge-cpu/focus-os-2027
 
 - 🦋 **最新アップデート（Bluesky）**：https://bsky.app/profile/wangshirun.bsky.social
+- 🛍️ **その他2027年オフラインツール一覧（Gumroad）**：https://singguge.gumroad.com

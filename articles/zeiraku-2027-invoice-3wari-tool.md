@@ -36,3 +36,4 @@ https://zeiraku-2027.cloud.run
 ※試算結果は国税庁公表の令和8年度税制改正情報に基づく概算です。最終的な申告判断は税理士または所轄税務署にご確認ください。
 
 - 🦋 **最新アップデート（Bluesky）**：https://bsky.app/profile/wangshirun.bsky.social
+- 🛍️ **その他2027年オフラインツール一覧（Gumroad）**：https://singguge.gumroad.com

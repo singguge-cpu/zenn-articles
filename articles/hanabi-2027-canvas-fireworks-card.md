@@ -22,3 +22,4 @@ published: true
 - [Hanabi 2027 Complete Kit（日・英・中3言語対応 / $4.99）](https://singguge.gumroad.com/l/hanabi-2027-kit)
 
 - 🦋 **最新アップデート（Bluesky）**：https://bsky.app/profile/wangshirun.bsky.social
+- 🛍️ **その他2027年オフラインツール一覧（Gumroad）**：https://singguge.gumroad.com
