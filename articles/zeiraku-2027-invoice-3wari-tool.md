@@ -37,3 +37,6 @@ https://zeiraku-2027.cloud.run
 
 - 🦋 **最新アップデート（Bluesky）**：https://bsky.app/profile/wangshirun.bsky.social
 - 🛍️ **その他2027年オフラインツール一覧（Gumroad）**：https://singguge.gumroad.com
+
+---
+_Updated: 2026-12-27_
