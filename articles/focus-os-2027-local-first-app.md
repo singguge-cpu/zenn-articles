@@ -1,5 +1,5 @@
 ---
-title: "Notion疲れを解消！ログイン不要・完全ローカル保存の「2027年 習慣ヒートマップ＆資産シミュレーター（FocusOS 2027）」を作った"
+title: "ログイン不要・完全ローカルの2027年習慣＆資産アプリ（FocusOS 2027）を作った"
 emoji: "🌱"
 type: "tech"
 topics: ["個人開発", "javascript", "生産性向上", "localfirst", "web"]

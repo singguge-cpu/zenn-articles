@@ -1,5 +1,5 @@
 ---
-title: "依存ゼロ・DBゼロで作る「2027年賀インタラクティブ花火カード」— Canvas物理とBase64URL共有・単一HTML書き出し"
+title: "依存ゼロで作る2027年賀インタラクティブ花火カード（Canvas物理＋単一HTML書き出し）"
 emoji: "🎆"
 type: "tech"
 topics: ["javascript", "canvas", "html5", "個人開発", "フロントエンド"]
