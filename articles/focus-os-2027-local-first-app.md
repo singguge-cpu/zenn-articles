@@ -22,3 +22,5 @@ https://focus-os-2027.cloud.run
 - 🆓 **無料2027年A4印刷プランナー＆家計CSVスターターパック（$0+）**：https://singguge.gumroad.com/l/2027-starter-pack
 - ⚡ **FocusOS 2027 オフライン永久Pro版＆完全ソース（$9.99）**：https://singguge.gumroad.com/l/focus-os-2027-pro
 - 💻 **GitHub（MIT Open Source）**：https://github.com/singguge-cpu/focus-os-2027
+
+- 🦋 **最新アップデート（Bluesky）**：https://bsky.app/profile/wangshirun.bsky.social

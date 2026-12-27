@@ -20,3 +20,5 @@ published: true
 ## 4テーマ＆完全ソースコード一式（商用・ギフト利用可）
 4テーマのプリビルドカード＋オフライン編集スタジオ＋デプロイ可能な完全ソース一式は Gumroad でも公開しています：
 - [Hanabi 2027 Complete Kit（日・英・中3言語対応 / $4.99）](https://singguge.gumroad.com/l/hanabi-2027-kit)
+
+- 🦋 **最新アップデート（Bluesky）**：https://bsky.app/profile/wangshirun.bsky.social

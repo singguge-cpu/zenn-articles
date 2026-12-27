@@ -34,3 +34,5 @@ https://zeiraku-2027.cloud.run
 - ローカル永久保存版＋70%控除仕訳CSV＋確定申告チェックリスト（Proキット $4.99）：https://singguge.gumroad.com/l/zeiraku-2027-pro
 
 ※試算結果は国税庁公表の令和8年度税制改正情報に基づく概算です。最終的な申告判断は税理士または所轄税務署にご確認ください。
+
+- 🦋 **最新アップデート（Bluesky）**：https://bsky.app/profile/wangshirun.bsky.social
